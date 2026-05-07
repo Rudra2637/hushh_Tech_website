@@ -17,6 +17,7 @@ COPY dist/ dist/
 # Copy server and API routes
 COPY server.js ./
 COPY api/ api/
+COPY shared/ shared/
 
 ENV PORT=8080
 ENV NODE_ENV=production
